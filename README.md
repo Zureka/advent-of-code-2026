@@ -1,23 +1,25 @@
 # advent-of-code-2026
 
-To install dependencies:
+Install dependencies:
 
 ```bash
 bun install
 ```
 
-To run:
+## Running a day
+
+Each day's solution is in `src/dayNN.ts`. By default it reads the full puzzle input from `data/dayNN_full.txt`:
 
 ```bash
-bun run index.js
+bun run src/day01.ts
+bun run src/day02.ts
 ```
 
-To type check:
+To run against a different input, such as the example, pass the file path as the first argument:
 
 ```bash
-bun check
+bun run src/day01.ts data/day01_example.txt
+bun run src/day02.ts data/day02_example.txt
 ```
 
-Run `bun fmt` to format the code.
-
-This project was created using `bun init` in bun v1.4.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+Puzzle inputs go in `data/`, which is gitignored and not committed.
