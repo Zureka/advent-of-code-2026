@@ -1,6 +1,6 @@
 import { file } from "bun";
 
-const inputPath = Bun.argv[2] ?? "data/day1_full.txt";
+const inputPath = Bun.argv[2] ?? "data/day01_full.txt";
 const lines = (await file(inputPath).text()).split("\n").filter(line => line !== "");
 
 const counts = new Map<string, number>();
